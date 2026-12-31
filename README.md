@@ -8,7 +8,7 @@ I build games, apps and websites.
 
 A made-up political mafia game and Bangladesh's first browser-based tactical shooter. Five against five, free to play, in Bangla and English.
 
-**[Play in the browser](https://callofdurniti.com)** &nbsp;·&nbsp; **[Download for Windows, Mac, Linux and Android](https://github.com/Obsidianblade/call-of-durniti/releases/latest)** &nbsp;·&nbsp; [Website](https://play.callofdurniti.com/en/)
+**[Play in the browser](https://callofdurniti.com)** &nbsp;·&nbsp; **[Download for Windows, Mac and Linux](https://github.com/Obsidianblade/call-of-durniti/releases/latest)** &nbsp;·&nbsp; [Website](https://play.callofdurniti.com/en/)
 
 <table>
   <tr>
